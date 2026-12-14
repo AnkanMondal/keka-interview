@@ -1,3 +1,17 @@
-spring:
-  application:
-    name: interview
+server:
+  port: 8080
+
+app:
+  exotel:
+    base-url: https://localhost:8081
+    from-number: +911234567890
+    default-oncall-number: +911234567891
+    connect-timeout-ms: 2000
+    read-timeout-ms: 5000
+
+logging:
+  level:
+    root: INFO
+    com.keka.hr: DEBUG
+  pattern:
+    console: "%d{HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n"
